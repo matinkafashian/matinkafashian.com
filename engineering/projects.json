@@ -1,0 +1,62 @@
+{
+  "applied-ai": [
+    {
+      "id": "project-content",
+      "title": "Agentic Content Platform",
+      "text": "A content workflow with human approval and a retrieval assistant that routes uncertain questions to a person.",
+      "repo": "https://github.com/matinkafashian/agentic-content-platform"
+    },
+    {
+      "id": "project-ai-chat-assistant",
+      "title": "AI Chat Assistant",
+      "text": "Visitors can ask about my work in English or Persian. The assistant draws on a curated knowledge base and follows the conversation across messages.",
+      "repo": "https://github.com/matinkafashian/matinkafashian-AI-assistance-chatbot"
+    },
+    {
+      "id": "project-karlancer-agent",
+      "title": "Karlancer Agent",
+      "text": "Find freelance projects that match an AI engineer’s skills, draft a tailored Persian proposal and track the first client reply.",
+      "repo": "https://github.com/matinkafashian/karlancer-agent"
+    }
+  ],
+  "computer-vision": [
+    {
+      "id": "project-face-recognition",
+      "title": "Face Recognition",
+      "text": "Can a new photo be matched to someone in a local gallery? This Flask app compares one face at a time and returns the closest enrolled label when the similarity clears its threshold.",
+      "repo": "https://github.com/matinkafashian/Face-Recognition"
+    },
+    {
+      "id": "project-fetal-planes",
+      "title": "Fetal Ultrasound Plane Classification",
+      "text": "Which view does an ultrasound image show? A PyTorch notebook fine-tunes EfficientNetV2-S to distinguish six categories in Fetal Planes DB and evaluates the best checkpoint on the supplied test split.",
+      "repo": "https://github.com/matinkafashian/-Fetal-Planes-Classification-using-EfficientNetV2-S-PyTorch-"
+    },
+    {
+      "id": "project-vehicle-analytics",
+      "title": "Vehicle Tracking & Counting with YOLO",
+      "text": "Follow vehicles through traffic footage and count how many occupy each polygonal zone. Persistent track IDs connect detections across frames.",
+      "repo": "https://github.com/matinkafashian/vehicle-analytics-yolo"
+    },
+    {
+      "id": "project-invisibility-cloak",
+      "title": "Real-Time Invisibility Cloak",
+      "text": "A colored cloth reveals the scene behind it in a live camera feed. The effect combines a saved image of the empty background with the current frame.",
+      "repo": "https://github.com/matinkafashian/Harry_Potter_cloak-opencv"
+    },
+    {
+      "id": "project-ocr",
+      "title": "OCR & Image Preprocessing",
+      "text": "Read text from noisy images using OpenCV and Tesseract. This Python experiment explores how the quality of the input affects the characters an OCR engine returns.",
+      "repo": "https://github.com/matinkafashian/High-Accuracy-CAPTCHA-Solver-with-OCR-and-Image-Preprocessing-in-Python"
+    }
+  ],
+  "machine-learning": [
+    {
+      "id": "project-flood",
+      "title": "Flood Hazard Mapping",
+      "text": "Compare three classifiers and follow the results from a table of basin observations to a georeferenced flood hazard map. The notebook exports a GeoTIFF for inspection in GIS software.",
+      "repo": "https://github.com/matinkafashian/FloodHazardPrediction-GIS-ML"
+    }
+  ]
+}

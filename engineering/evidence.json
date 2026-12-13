@@ -1,0 +1,11 @@
+{
+ "content": "A human editor approves each post. The assistant routes uncertain answers to a person. Its 0.90 confidence threshold is a routing rule, not measured accuracy.",
+ "ai-chat-assistant": "This chatbot demo has no published answer-quality benchmark. Test it with known questions and check how it handles missing information.",
+ "karlancer-agent": "Review the proposal draft and the safeguards around submission separately. No hiring or conversion rate is claimed.",
+ "face-recognition": "This local Flask demo compares a photo with enrolled faces. Test both false matches and missed matches before choosing a threshold. No identification rate is reported.",
+ "fetal-planes": "The saved evaluation reports 94.68% accuracy on 3,725 test images. Patient independence across splits has not been confirmed. This is a research exercise.",
+ "vehicle-analytics": "The count is the number of vehicles in each zone per frame. It is not cumulative traffic volume. Tracking accuracy has not been measured here.",
+ "invisibility-cloak": "This camera experiment uses a reference frame of the empty scene. Moving the camera or changing the lighting can reveal the edges of the mask.",
+ "ocr": "This OCR experiment compares preprocessing choices on noisy text. To evaluate them, compare the output with a hand-checked transcript. No character error rate is reported.",
+ "flood": "This exploratory notebook exports a flood hazard map. Scaling before the split can bias the comparison. Performance in other regions remains unverified."
+}

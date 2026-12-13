@@ -1,0 +1,9 @@
+.paper,main,#walkthrough,.walk,.walk>*,details,details>*,pre,code{min-inline-size:0;max-inline-size:100%;box-sizing:border-box}
+details,summary,.walk p,.copy p,li,td{overflow-wrap:anywhere}
+pre{overflow-x:auto;white-space:pre;max-width:100%;overscroll-behavior-x:contain}
+pre code{white-space:pre;overflow-wrap:normal}
+table{width:100%;table-layout:fixed}
+:focus-visible{outline:2px solid #ace5ff;outline-offset:3px}
+summary{min-height:44px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+.evidence{border-left:2px solid #91dafe;padding:6px 0 6px 18px;font:400 17px/1.65 system-ui;color:#d4edff;max-width:70ch;margin:28px 0}

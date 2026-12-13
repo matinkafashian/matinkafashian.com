@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://matinkafashian.com/sitemap.xml

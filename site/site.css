@@ -1,0 +1,61 @@
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #b7e4ff!important;outline-offset:3px}
+#access{position:fixed;right:4%;top:8px;z-index:9999;display:flex;align-items:center;gap:14px;font:600 14px/1.3 system-ui}
+#access a,#access summary{color:#c3eaff;display:flex;align-items:center;min-height:44px;text-decoration:none;cursor:pointer}
+#access summary::after{content:" +"}
+#access details[open] summary::after{content:" −"}
+#access section{position:absolute;top:48px;right:0;width:min(295px,89vw);padding:10px 18px;background:#071527;border:1px solid #476480;border-radius:12px}
+#access a:hover,#access summary:hover{color:white;text-decoration:underline}
+#access section a{padding:5px 0}
+#access summary::-webkit-details-marker{display:none}
+#main nav [data-framer-name="Links"]{display:none!important}
+#main nav a[data-framer-name="Wordmark"]{min-height:44px;display:flex;align-items:center}
+.sr-title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:600px){
+ #access{font-size:13px;gap:10px;right:14px}
+ [data-framer-name="File Label"] p{font-size:10px!important;letter-spacing:1px!important}
+ [data-framer-name="Introduction"]{isolation:isolate}
+ [data-framer-name="Introduction"]::before{content:"";position:absolute;inset:-28px -45px;background:linear-gradient(transparent,#030912ec 18%,#030912f2 85%,transparent);z-index:-1;pointer-events:none}
+ [data-framer-name="Introduction"] p{color:#edf7ff!important}
+ [data-framer-name="Name 1"] p,[data-framer-name="Name 2"] p{text-shadow:0 2px 6px #030912,0 0 2px #030912!important;-webkit-text-stroke:1px #183856!important;color:#b9e8ff!important}
+ [data-framer-name="File"]{max-width:38vw!important}
+ .fx-suitup-stage button{min-height:44px}
+ footer.fx-signal{padding-bottom:80px!important}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+#access>a[href="/contact"]{display:flex!important}
+#access{background:#030912;border-radius:8px;padding-inline:5px}
+@media(max-width:600px){
+ [data-framer-name="Bottom"]:has([data-framer-name="Status Value"]){translate:0 -36px}
+ [data-framer-name="Introduction"]{translate:0 -24px}
+}
+@media(max-width:360px){#access{gap:8px;font-size:12px;right:5px}}
+@media(max-height:650px) and (max-width:600px){
+ [data-framer-name="Bottom"]:has([data-framer-name="Status Value"]){translate:0 -18px}
+ [data-framer-name="Status"]:has([data-framer-name="Status Value"]){visibility:hidden}
+ [data-framer-name="Introduction"]{translate:0 -4px}
+}
+#access details[open] section a{display:flex!important}
+@media(max-width:360px) and (max-height:650px){[data-framer-name="Name 1 Wrap"],[data-framer-name="Name 2 Wrap"]{translate:0 -26px}}
+.framer-19yhipn p,.framer-lt9z7d p,.framer-mnzujd p{color:#a6bace!important}
+form select,form option,form textarea,form input{color-scheme:dark;color:#edf7ff!important;background-color:#081626!important}
+form select:invalid{color:#c3d6e5!important}
+@media(min-width:1200px){footer .fx-signal .framer-pyrkom{translate:0 -22px}}
+/* Reserve the last row for the fixed Framer mark. */
+#main:has(footer .fx-signal){padding-bottom:44px;background:#030912}
+@media(max-width:809px){
+ footer .fx-signal .framer-pyrkom p[data-matin-signature]{font-size:clamp(15px,5vw,22px)!important}
+}
+footer .fx-signal .framer-1q1s6hm{visibility:hidden}
+footer [data-framer-name="Status"] > [data-framer-name="Dot"]{visibility:hidden!important}
+svg[data-matched]{color:#b7e4ff}
+.portrait-first{height:100svh;display:flex;align-items:end;justify-content:center;overflow:hidden}
+.portrait-first img{height:90%;width:auto;flex:none;mask-image:linear-gradient(to top,transparent,#000 10%)}
+@media(max-width:699px){.portrait-first img{height:78%}}
+.portrait-first picture{display:contents}
+/* Reserve the initial gallery viewport until the embedded gallery reports its height. */
+:is(.framer-1t9jepo-container,.framer-15ulkgx-container,.framer-tybd5t-container){min-height:min(100svh,850px)!important}
+.draft-tools{width:100%;color:#c3d6e5;font:15px/1.55 system-ui}
+.draft-tools p{margin:0}
+.draft-tools button{cursor:pointer;min-height:44px;background:transparent;color:#9edfff;text-decoration:underline;border:0;padding:0 12px 0 0;font:inherit}
+.draft-tools textarea{display:block;width:100%;min-height:120px}
