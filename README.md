@@ -1,6 +1,6 @@
-# Matin Kafashian · AI Engineering Portfolio
+# Matin Kaffashianbilandi · AI Engineering Portfolio
 
-[Live portfolio](https://matinkafashian.com/) · [Project index](engineering/projects.json) · [Contact](https://matinkafashian.com/contact)
+[Resume](https://github.com/matinkafashian/applied-ai-portfolio/blob/main/Matin_Kafashian_Resume.pdf) | [Live portfolio](https://matinkafashian.com/) · [Project index](engineering/projects.json) · [Contact](https://matinkafashian.com/contact)
 
 Nine projects across three areas of applied AI. Each case study links implementation choices to what a reviewer can run, inspect or measure. The [evaluation notes](engineering/evidence.json) distinguish measured results from proposed checks.
 
